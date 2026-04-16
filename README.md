@@ -151,13 +151,12 @@ employee-performance-predictor/
 
 ## 📸 Dashboard Preview 
 
-*(Note: Once pushed to GitHub, add your screenshot images to an `assets/` folder and link them below).*
 
 > **Overview Page:** High-level KPIs, Demographics, and Department Health.  
 > **Predict Engine:** Real-time forecasting and trajectory analysis.  
 > **Intervention Tool:** Root cause badges and automated HR planning.  
 
-*(Place your images in the repository and update the links like this: `![Overview](assets/overview.png)`)*
+![Overview](images/image.png)
 
 ---
 
